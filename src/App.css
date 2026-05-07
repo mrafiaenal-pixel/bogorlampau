@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+body {
+  scroll-behavior: smooth;
+}
+
+@keyframes spinM {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+@keyframes spinK {
+    0% {
+        transform: translateX(-37%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-30px); }
+  100% { transform: translateY(0px); }
+}
+
+.ani {
+  animation: float 4s ease-in-out infinite;
+}
+
+.anim {
+  animation: float 4s ease-in-out infinite;
+  animation-delay: 2s;
+}
+
+body {
+  background-color: #0f172a;
+  scroll-behavior: smooth;
+}
+
+@keyframes yg {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(180deg);
+  }
+}
+
+@keyframes glow-pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.2); 
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: scale(1.02);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+.active-glow {
+  animation-name: glow-pulse;
+  animation-duration: 2s;
+  animation-fill-mode: both; 
+}
